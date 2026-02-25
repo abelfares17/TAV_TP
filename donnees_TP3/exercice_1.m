@@ -73,7 +73,7 @@ temps_affichage = 0.05;
 T = T_0;
 for q = 1:q_max
 
-	k = recuit_simule(k,AD,beta,T);
+	k = recuit_simule(k,AD,beta,T); 
 
 	% Mise a jour de l'affichage :
 	for i = 1:nb_lignes
