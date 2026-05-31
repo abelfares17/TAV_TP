@@ -1,0 +1,5 @@
+function u_kp1 = debruitage(b,u_k,lambda,Dx,Dy,epsilon)
+    N = length(u_k);
+    W = spdiags(,0,)
+    A_k = speye(); 
+    u_kp1 = A\b;

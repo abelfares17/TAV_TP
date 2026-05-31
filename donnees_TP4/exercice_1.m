@@ -37,7 +37,7 @@ for i = 1:N
             c_dist = c(1:i,:) - c_i;
             c_dist = sum(c_dist.^2);
             if sum(c_dist < seuil) == 0
-                fini = true
+                fini = true;
             end
         end
     else
